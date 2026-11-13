@@ -8,15 +8,24 @@
   </head>
 <body>
   <h1>Adivina el número de 4 cifras</h1>
+  <div class="textoExplicativo">
   <p>En este juego debes de escribir números de 4 cifras hasta adivinarlo, pero cuando los escribas 
   solo te dira cuantos digitos adivinaste que se encuentran en su respectivo lugar.</p>
+  </div>
     
   <div class="divInput">
     <input id="input">
   </div>
+
+  <div class="divResultado">
+  <div class="resultado" id="resultado">Adivina...</div>
+  </div>
+
   <div class="divButton">
     <button type="button" class="btn-solid theme-info" id="adivinarButton">Adivinar</button>
   </div>
+
+  <div class="divContador" id="divContador"></div>
 
   <script src="script.js"></script>
 </body>

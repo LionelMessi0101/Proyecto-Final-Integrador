@@ -1,13 +1,13 @@
 let input = document.getElementById("input");
 let botonAdivinar = document.getElementById("adivinarButton");
 let Random;
+let resultado = document.getElementById("resultado");
+let contador = 0;
 
 Random = Math.floor(Math.random() * 8999) + 1000;
 
 botonAdivinar.addEventListener("click", function(){
-console.log(input.value.split(""));
 splitRandom = String(Random).split("");
-//console.log(splitRandom);
 
 if(splitRandom[0] == input.value[0])
 {
@@ -17,16 +17,19 @@ if(splitRandom[0] == input.value[0])
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("Todos iguales");
+                resultado.innerHTML = "Todos correctos";
+                contador = contador + 1;
             }
             else
             {
-                console.log("3 digitos iguales");
+                resultado.innerHTML = "3 dígitos correctos";
+                contador = contador + 1;
             }
         }
         else
         {
-            console.log("2 digitos iguales");
+            resultado.innerHTML = "2 dígitos correctos";
+            contador = contador + 1;
         }
     }
     else
@@ -35,22 +38,26 @@ if(splitRandom[0] == input.value[0])
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("3 digitos iguales");
+                resultado.innerHTML = "3 dígitos correctos";
+                contador = contador + 1;
             }
             else
             {
-                console.log("2 digitos iguales"); 
+                resultado.innerHTML = "2 dígitos correctos";
+                contador = contador + 1;
             }
         }
         else
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("2 digitos iguales");
+                resultado.innerHTML = "2 dígitos correctos";
+                contador = contador + 1;
             }
             else
             {
-                console.log("1 digito igual");
+                resultado.innerHTML = "1 dígito correcto";
+                contador = contador + 1;
             }
         }
     }
@@ -63,22 +70,26 @@ else
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("3 digitos iguales");
+                resultado.innerHTML = "3 dígitos correctos";
+                contador = contador + 1;
             }
             else
             {
-                console.log("2 digitos iguales");
+                resultado.innerHTML = "2 dígitos correctos";
+                contador = contador + 1;
             }
         }
         else
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("2 digitos iguales");
+                resultado.innerHTML = "2 dígitos correctos";
+                contador = contador + 1;
             }
             else
             {
-                console.log("1 digito igual");
+                resultado.innerHTML = "1 dígito correcto";
+                contador = contador + 1;
             }
         }
     }
@@ -88,24 +99,29 @@ else
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("2 digitos iguales");
+                resultado.innerHTML = "2 dígitos correctos";
+                contador = contador + 1;
             }
             else
             {
-                console.log("1 digito igual");
+                resultado.innerHTML = "1 dígito correcto";
+                contador = contador + 1;
             }
         }
         else
         {
             if(splitRandom[3] == input.value[3])
             {
-                console.log("1 digito igual");
+                resultado.innerHTML = "1 dígito correcto";
+                contador = contador + 1;
             }
             else
             {
-                console.log("No pegaste una");
+                resultado.innerHTML = "No pegaste una";
+                contador = contador + 1;
             }
         }
     }
 }
+    document.getElementById("divContador").innerHTML = contador
 })
