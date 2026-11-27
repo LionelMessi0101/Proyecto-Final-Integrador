@@ -3,6 +3,7 @@ let botonAdivinar = document.getElementById("adivinarButton");
 let Random;
 let resultado = document.getElementById("resultado");
 let contador = 0;
+let divContadorNumero = document.getElementById("divContadorNumero");
 
 Random = Math.floor(Math.random() * 8999) + 1000;
 
@@ -123,5 +124,5 @@ else
         }
     }
 }
-    document.getElementById("divContador").innerHTML = contador
+    divContadorNumero.innerHTML = contador;
 })

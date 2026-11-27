@@ -16,14 +16,15 @@ h1{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    margin-top: 40px;
-    margin-bottom: 20px;
+    margin-top: 30px;
+    margin-bottom: 10px;
 }
 
-p{
+.pExplicativo{
     text-align: center;
     color: black;
-    width: 65%;
+    width: 75%;
+    font-size: 20px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
@@ -64,6 +65,22 @@ p{
     width: 100%;
     height: auto;
     text-align: center;
+    display: flex;
+}
+
+.divContadorNumero{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.intentos{
+    width: 100%;
+    height: auto;
+    font-size: 35px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 button{
