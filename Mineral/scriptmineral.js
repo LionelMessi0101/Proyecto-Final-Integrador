@@ -3,7 +3,9 @@ let mostrarMinerales = document.getElementById("mostrarMinerales");
 let random;
 let limite = 0;
 let opacidad = 120;
-let textoTotal = document.getElementById("textoTotal");
+let divTextoTotal = document.getElementById("divTextoTotal");
+let divNumeroTotal = document.getElementById("divNumeroTotal");
+let totalDiamantes = 0;
 
 botonImg.addEventListener("click", function(){
     if(limite < 5)
@@ -14,11 +16,13 @@ botonImg.addEventListener("click", function(){
         limite = limite + 1;
         opacidad -= 20;
         botonImg.style.opacity = `${opacidad}%`
+        totalDiamantes += random;
     }
     else
     {
         mostrarMinerales.innerHTML = "No se puede minar más, has llegado al limite";
-        textoTotal.innerHTML = "El total de diamantes conseguidos es: ";
+        divTextoTotal.innerHTML = "El total de diamantes conseguidos es:";
+        divNumeroTotal.innerHTML = totalDiamantes;
     }
     
 })
