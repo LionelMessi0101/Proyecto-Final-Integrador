@@ -119,6 +119,7 @@ else
             else
             {
                 resultado.innerHTML = "No pegaste una";
+                resultado.classList.toggle("brillo");
                 contador = contador + 1;
             }
         }
